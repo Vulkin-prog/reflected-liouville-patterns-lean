@@ -1,0 +1,477 @@
+[
+  {
+    "env": "theorem",
+    "source": "reflected_liouville_patterns_publication_sources/reflected_liouville_patterns_en.tex",
+    "start": 105,
+    "end": 112,
+    "labels": [
+      "thm:all",
+      "eq:main-all"
+    ],
+    "caption": "Four patterns at every large total",
+    "refs": [],
+    "pdf": "reflected_liouville_patterns_publication_en.pdf",
+    "page": 2,
+    "number": "Theorem 1.1",
+    "sha256": "97c2941f6da58187bab9be42a4cf9922c96af145144b6ee6f453842fb619d008"
+  },
+  {
+    "env": "theorem",
+    "source": "reflected_liouville_patterns_publication_sources/reflected_liouville_patterns_en.tex",
+    "start": 136,
+    "end": 143,
+    "labels": [
+      "thm:robust",
+      "eq:main-robust"
+    ],
+    "caption": "Uniform prime perturbations",
+    "refs": [],
+    "pdf": "reflected_liouville_patterns_publication_en.pdf",
+    "page": 3,
+    "number": "Theorem 1.2",
+    "sha256": "537dbe4956470a306fb0fdd77aa9c9875164f5b300ba02d29fd279a260818dcf"
+  },
+  {
+    "env": "corollary",
+    "source": "reflected_liouville_patterns_publication_sources/reflected_liouville_patterns_en.tex",
+    "start": 151,
+    "end": 156,
+    "labels": [
+      "cor:primecount"
+    ],
+    "caption": "A counting formulation of the budget",
+    "refs": [
+      "thm:robust"
+    ],
+    "pdf": "reflected_liouville_patterns_publication_en.pdf",
+    "page": 3,
+    "number": "Corollary 1.3",
+    "sha256": "a99dd53fe6bd99d3329d521dcc8acf7a12a74b50f8fd1732ffbfceacd71e7fba"
+  },
+  {
+    "env": "theorem",
+    "source": "reflected_liouville_patterns_publication_sources/reflected_liouville_patterns_en.tex",
+    "start": 174,
+    "end": 198,
+    "labels": [
+      "thm:prime",
+      "eq:main-prime",
+      "eq:sixclasses",
+      "eq:exceptionfamily",
+      "eq:sparsewindow",
+      "eq:sparsecount",
+      "eq:zero-intro"
+    ],
+    "caption": "Prime totals with a logarithmic loss",
+    "refs": [
+      "eq:main-prime"
+    ],
+    "pdf": "reflected_liouville_patterns_publication_en.pdf",
+    "page": 3,
+    "number": "Theorem 1.4",
+    "sha256": "72578b0b12eca1057fb1fa992f3fb832a5a445a6a8b0157397e596958e415065"
+  },
+  {
+    "env": "inputthm",
+    "source": "reflected_liouville_patterns_publication_sources/reflected_liouville_patterns_en.tex",
+    "start": 306,
+    "end": 312,
+    "labels": [
+      "in:mean",
+      "eq:liouvillemean"
+    ],
+    "caption": "Prime counts and the Liouville mean",
+    "refs": [],
+    "pdf": "reflected_liouville_patterns_publication_en.pdf",
+    "page": 7,
+    "number": "Classical input 2.1",
+    "sha256": "7be7346b91d8b2936cb4ee67464b9499e11fbbdb27249d18c1c207a74b71549f"
+  },
+  {
+    "env": "inputthm",
+    "source": "reflected_liouville_patterns_publication_sources/reflected_liouville_patterns_en.tex",
+    "start": 314,
+    "end": 320,
+    "labels": [
+      "in:burgess",
+      "eq:burgess"
+    ],
+    "caption": "Burgess at parameter two",
+    "refs": [],
+    "pdf": "reflected_liouville_patterns_publication_en.pdf",
+    "page": 7,
+    "number": "Classical input 2.2",
+    "sha256": "c9416444e839815fe6259c96d73cc6eb61e01a95d0e19d3464ed0fb5f87cc412"
+  },
+  {
+    "env": "inputthm",
+    "source": "reflected_liouville_patterns_publication_sources/reflected_liouville_patterns_en.tex",
+    "start": 322,
+    "end": 328,
+    "labels": [
+      "in:bt",
+      "eq:bt"
+    ],
+    "caption": "Brun--Titchmarsh",
+    "refs": [],
+    "pdf": "reflected_liouville_patterns_publication_en.pdf",
+    "page": 7,
+    "number": "Classical input 2.3",
+    "sha256": "b161e4a50e36fa673d217087d1e3ba0ac11f0f49cd83ab50ee28953367604e44"
+  },
+  {
+    "env": "inputthm",
+    "source": "reflected_liouville_patterns_publication_sources/reflected_liouville_patterns_en.tex",
+    "start": 330,
+    "end": 342,
+    "labels": [
+      "in:pollack",
+      "eq:pollack",
+      "eq:siegel"
+    ],
+    "caption": "A quadratic convolution and Siegel",
+    "refs": [],
+    "pdf": "reflected_liouville_patterns_publication_en.pdf",
+    "page": 8,
+    "number": "Classical input 2.4",
+    "sha256": "32646c6e3e027922d77af14af2ef21b88e42674d0d2025770c2ea8e8b39a3b84"
+  },
+  {
+    "env": "inputthm",
+    "source": "reflected_liouville_patterns_publication_sources/reflected_liouville_patterns_en.tex",
+    "start": 344,
+    "end": 346,
+    "labels": [
+      "in:page"
+    ],
+    "caption": "Nonvanishing and Landau--Page",
+    "refs": [],
+    "pdf": "reflected_liouville_patterns_publication_en.pdf",
+    "page": 8,
+    "number": "Classical input 2.5",
+    "sha256": "b6ae45a3989435d57dead20b30ac1d55cfd300d7ab71948d8267938fb0ab8157"
+  },
+  {
+    "env": "lemma",
+    "source": "reflected_liouville_patterns_publication_sources/reflected_liouville_patterns_en.tex",
+    "start": 356,
+    "end": 369,
+    "labels": [
+      "lem:uniformcosts",
+      "eq:uniformcosts",
+      "eq:unitprefix"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "reflected_liouville_patterns_publication_en.pdf",
+    "page": 8,
+    "number": "Lemma 2.6",
+    "sha256": "a9ca3d25b71fdd24f6504321d46c48e93a6d8d56c0ee63ac8a013c88737f662f"
+  },
+  {
+    "env": "lemma",
+    "source": "reflected_liouville_patterns_publication_sources/reflected_liouville_patterns_en.tex",
+    "start": 383,
+    "end": 391,
+    "labels": [
+      "lem:energy",
+      "eq:energyexact",
+      "eq:energybound"
+    ],
+    "caption": "Rectangular product energy",
+    "refs": [],
+    "pdf": "reflected_liouville_patterns_publication_en.pdf",
+    "page": 9,
+    "number": "Lemma 3.1",
+    "sha256": "ea1b230e11b6ff4dbab5d599288d886d454870b53087ebb6f870f36460329e13"
+  },
+  {
+    "env": "lemma",
+    "source": "reflected_liouville_patterns_publication_sources/reflected_liouville_patterns_en.tex",
+    "start": 396,
+    "end": 406,
+    "labels": [
+      "lem:reconstruct",
+      "eq:reconstruct-primes"
+    ],
+    "caption": "Uniform reconstruction",
+    "refs": [],
+    "pdf": "reflected_liouville_patterns_publication_en.pdf",
+    "page": 9,
+    "number": "Lemma 3.2",
+    "sha256": "521698784e7018422a4ba3b22f193990f20b581c70c2d30fd65fe15c4b303cbd"
+  },
+  {
+    "env": "lemma",
+    "source": "reflected_liouville_patterns_publication_sources/reflected_liouville_patterns_en.tex",
+    "start": 475,
+    "end": 482,
+    "labels": [
+      "lem:descent",
+      "eq:descent"
+    ],
+    "caption": "Reflection-to-dilation descent",
+    "refs": [],
+    "pdf": "reflected_liouville_patterns_publication_en.pdf",
+    "page": 11,
+    "number": "Lemma 4.1",
+    "sha256": "81b846e8aa3350bd98f6e1bd045e6784c24ddbc593338616d9a355922ba38695"
+  },
+  {
+    "env": "lemma",
+    "source": "reflected_liouville_patterns_publication_sources/reflected_liouville_patterns_en.tex",
+    "start": 520,
+    "end": 530,
+    "labels": [
+      "lem:averaging",
+      "eq:averaging"
+    ],
+    "caption": "Quadratic averaging with small denominators",
+    "refs": [],
+    "pdf": "reflected_liouville_patterns_publication_en.pdf",
+    "page": 11,
+    "number": "Lemma 4.2",
+    "sha256": "1ae4e84aff8000f5ba7ca0de61b27c76d1ee281ed0db8764c462322153b1493c"
+  },
+  {
+    "env": "lemma",
+    "source": "reflected_liouville_patterns_publication_sources/reflected_liouville_patterns_en.tex",
+    "start": 614,
+    "end": 625,
+    "labels": [
+      "lem:moment",
+      "eq:moment",
+      "eq:familysize"
+    ],
+    "caption": "Prime-product moment",
+    "refs": [],
+    "pdf": "reflected_liouville_patterns_publication_en.pdf",
+    "page": 13,
+    "number": "Lemma 5.1",
+    "sha256": "0a2c05d439083e174efb8e03920d88f0b893ba6169d7884ab5429972c9a78bad"
+  },
+  {
+    "env": "proposition",
+    "source": "reflected_liouville_patterns_publication_sources/reflected_liouville_patterns_en.tex",
+    "start": 705,
+    "end": 713,
+    "labels": [
+      "prop:nonconcentration",
+      "eq:oriented"
+    ],
+    "caption": "Oriented non-concentration",
+    "refs": [],
+    "pdf": "reflected_liouville_patterns_publication_en.pdf",
+    "page": 15,
+    "number": "Proposition 5.2",
+    "sha256": "29e89e3b6f36e7a3dfe0fe8c1eb68c8a05ce9bb90fc4c4cb7c7231aac0dcaed7"
+  },
+  {
+    "env": "theorem",
+    "source": "reflected_liouville_patterns_publication_sources/reflected_liouville_patterns_en.tex",
+    "start": 750,
+    "end": 761,
+    "labels": [
+      "thm:inverse",
+      "eq:inverseprefix",
+      "eq:inverseprime"
+    ],
+    "caption": "Generic logarithmic inverse",
+    "refs": [
+      "eq:extension"
+    ],
+    "pdf": "reflected_liouville_patterns_publication_en.pdf",
+    "page": 16,
+    "number": "Theorem 5.3",
+    "sha256": "92de9c0d2a24804df2ab5ad57b892b813adabbecd72c7cda0b63bdc7b83ffc8b"
+  },
+  {
+    "env": "proposition",
+    "source": "reflected_liouville_patterns_publication_sources/reflected_liouville_patterns_en.tex",
+    "start": 768,
+    "end": 775,
+    "labels": [
+      "prop:structured",
+      "eq:strongunit",
+      "eq:strongprefix",
+      "eq:strongprime"
+    ],
+    "caption": "High-precision structured branch",
+    "refs": [
+      "eq:extension"
+    ],
+    "pdf": "reflected_liouville_patterns_publication_en.pdf",
+    "page": 16,
+    "number": "Proposition 5.4",
+    "sha256": "26ba0e7e23c8f10d780e390362e9afa82ebd47326f32c9e5a9df9fdf79c15d82"
+  },
+  {
+    "env": "lemma",
+    "source": "reflected_liouville_patterns_publication_sources/reflected_liouville_patterns_en.tex",
+    "start": 798,
+    "end": 815,
+    "labels": [
+      "lem:sourcemean",
+      "eq:sourceweight",
+      "eq:uniformmean"
+    ],
+    "caption": "",
+    "refs": [
+      "eq:liouvillemean"
+    ],
+    "pdf": "reflected_liouville_patterns_publication_en.pdf",
+    "page": 17,
+    "number": "Lemma 6.1",
+    "sha256": "0803f02c0f0d518032fcf616d993985f0a9b291ad06854cfc84754e58aec3451"
+  },
+  {
+    "env": "lemma",
+    "source": "reflected_liouville_patterns_publication_sources/reflected_liouville_patterns_en.tex",
+    "start": 853,
+    "end": 868,
+    "labels": [
+      "lem:mask",
+      "eq:unit-harmonic",
+      "eq:signed-harmonic",
+      "eq:mask"
+    ],
+    "caption": "Unit means and sign masks",
+    "refs": [],
+    "pdf": "reflected_liouville_patterns_publication_en.pdf",
+    "page": 18,
+    "number": "Lemma 6.2",
+    "sha256": "eb23a3cc04fb13936665575f14ce7793f0a50c5cd1666d8e08fbdc05b5402707"
+  },
+  {
+    "env": "proposition",
+    "source": "reflected_liouville_patterns_publication_sources/reflected_liouville_patterns_en.tex",
+    "start": 932,
+    "end": 941,
+    "labels": [
+      "prop:inventory",
+      "eq:inventory"
+    ],
+    "caption": "Common-deletion inventory",
+    "refs": [],
+    "pdf": "reflected_liouville_patterns_publication_en.pdf",
+    "page": 20,
+    "number": "Proposition 6.3",
+    "sha256": "557ae81792fca55e14e9f1f81f9a3d4f315fa33d3e9d726ab34487c0d304024d"
+  },
+  {
+    "env": "lemma",
+    "source": "reflected_liouville_patterns_publication_sources/reflected_liouville_patterns_en.tex",
+    "start": 968,
+    "end": 976,
+    "labels": [
+      "lem:signedsupply",
+      "eq:signedsupply"
+    ],
+    "caption": "Quantitative signed supply",
+    "refs": [
+      "prop:structured"
+    ],
+    "pdf": "reflected_liouville_patterns_publication_en.pdf",
+    "page": 20,
+    "number": "Lemma 6.4",
+    "sha256": "aa75fd753bab28a0ab8a4b58d8f49d8fe82172ae533cb03848264ef8ed84889b"
+  },
+  {
+    "env": "lemma",
+    "source": "reflected_liouville_patterns_publication_sources/reflected_liouville_patterns_en.tex",
+    "start": 1017,
+    "end": 1022,
+    "labels": [
+      "lem:positiveupper",
+      "eq:positiveupper"
+    ],
+    "caption": "A positive upper bound",
+    "refs": [],
+    "pdf": "reflected_liouville_patterns_publication_en.pdf",
+    "page": 21,
+    "number": "Lemma 7.1",
+    "sha256": "b3d0fd9837f7769842dded33bd420fd3201146e1fc78b390656aae3936ee93bf"
+  },
+  {
+    "env": "proposition",
+    "source": "reflected_liouville_patterns_publication_sources/reflected_liouville_patterns_en.tex",
+    "start": 1036,
+    "end": 1049,
+    "labels": [
+      "prop:filteredmean",
+      "eq:filteredmean",
+      "eq:localfactor"
+    ],
+    "caption": "Uniform infinite-prime filtering",
+    "refs": [],
+    "pdf": "reflected_liouville_patterns_publication_en.pdf",
+    "page": 22,
+    "number": "Proposition 7.2",
+    "sha256": "aed95133ce58bf0f4061f8c80f1d1b93cffeb7d321bf89fe3a2dac0ce74b40ba"
+  },
+  {
+    "env": "lemma",
+    "source": "reflected_liouville_patterns_publication_sources/reflected_liouville_patterns_en.tex",
+    "start": 1141,
+    "end": 1150,
+    "labels": [
+      "lem:blockselection",
+      "eq:blockselection",
+      "eq:lifting"
+    ],
+    "caption": "Disjoint-block selection",
+    "refs": [],
+    "pdf": "reflected_liouville_patterns_publication_en.pdf",
+    "page": 24,
+    "number": "Lemma 8.1",
+    "sha256": "98a1f820140d00ac9b5e8c33588576a38c647b553913ba71eeaeb53d813653d6"
+  },
+  {
+    "env": "proposition",
+    "source": "reflected_liouville_patterns_publication_sources/reflected_liouville_patterns_en.tex",
+    "start": 1218,
+    "end": 1224,
+    "labels": [
+      "prop:value-slope",
+      "eq:value-slope"
+    ],
+    "caption": "Value and derivative at a possible exception",
+    "refs": [],
+    "pdf": "reflected_liouville_patterns_publication_en.pdf",
+    "page": 25,
+    "number": "Proposition 10.1",
+    "sha256": "d66160247d013bbda644ed9f47447deef1de725392f74589de9d8989ca0b3268"
+  },
+  {
+    "env": "lemma",
+    "source": "reflected_liouville_patterns_publication_sources/reflected_liouville_patterns_en.tex",
+    "start": 1256,
+    "end": 1261,
+    "labels": [
+      "lem:secondderivative",
+      "eq:secondderivative"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "reflected_liouville_patterns_publication_en.pdf",
+    "page": 26,
+    "number": "Lemma 10.2",
+    "sha256": "11ddf1800584878fe85923d40e6837f35f2273781c9057b9c4c9a5acb6d2a7c6"
+  },
+  {
+    "env": "proposition",
+    "source": "reflected_liouville_patterns_publication_sources/reflected_liouville_patterns_en.tex",
+    "start": 1311,
+    "end": 1317,
+    "labels": [
+      "prop:endpoint",
+      "eq:endpointnecessary"
+    ],
+    "caption": "A necessary condition for uniform reciprocal robustness",
+    "refs": [],
+    "pdf": "reflected_liouville_patterns_publication_en.pdf",
+    "page": 27,
+    "number": "Proposition 11.1",
+    "sha256": "c347e90446466086ac45ccb6ca8d1303f8cfd486c5100cdea7ffbf026fdc1095"
+  }
+]

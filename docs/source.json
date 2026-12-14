@@ -1,0 +1,25 @@
+{
+  "id": 22959603,
+  "title": "Reflected sign patterns of the Liouville function at every large total",
+  "author": "Pouly, Brice",
+  "doi": "10.5281/zenodo.22959603",
+  "conceptdoi": "10.5281/zenodo.22959602",
+  "publication_date": "2026-09-25",
+  "license": "cc-by-4.0",
+  "files": [
+    {
+      "filename": "reflected_liouville_patterns_publication_sources.zip",
+      "url": "https://zenodo.org/api/records/22959603/files/reflected_liouville_patterns_publication_sources.zip/content",
+      "size": 38718,
+      "checksum": "md5:d5c37c9a11f04214d3d7e3a99282de16",
+      "sha256": "cdeeb023cd2d125e3f1fa1e6ea0a60b665f8fcada36fcdfbce928b9f0b17432a"
+    },
+    {
+      "filename": "reflected_liouville_patterns_publication_en.pdf",
+      "url": "https://zenodo.org/api/records/22959603/files/reflected_liouville_patterns_publication_en.pdf/content",
+      "size": 427644,
+      "checksum": "md5:e30a4aa78fa291a7b20cf17bed4faf9a",
+      "sha256": "f8775b72ff4d1be9383518b8ccbc280726c7ed93291178bff8a1af81716ed397"
+    }
+  ]
+}
