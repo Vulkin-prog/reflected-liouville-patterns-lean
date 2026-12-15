@@ -1,0 +1,25 @@
+Adaptation for Lean 4.37.0-rc2 of goldbach-proofs, Binary Goldbach and Chowla.
+See https://github.com/Goldbach-Proofs/binary-goldbach-chowla/tree/ed8973cdab5372e520a9be0f301d96791eddc615
+Apache License, Version 2.0. The source repository retains authorship of the
+analytic estimate, the GRH proof and their supporting modules. The included
+line edits and the split of MoebiusShiftedPrimesLargeShift are local changes.
+The port and application to ReflectedPatterns are independent of the authors
+of the imported proof. The source README credits
+
+  Visio-Vanitas (Chihaya Anon) for manuscript, decomposition and reduction
+  @l1ssandra for ChowlaReflectedExceptionalPairs
+  @xilin3 for ChowlaTypicalLiouvilleCancellation and BinaryChowlaMoebius
+  @socralee for BinaryChowlaLiouville, KcRadicalChowlaLiouville and
+    KcTargetThm15TwoLiouville
+  @wlwlw for MoebiusGoldbachComplement
+  @cediric for MoebiusShiftedPrimesLargeShift
+  @iryuko for FareyHyperbolaRectangles
+  @subfish-zhou for GrhProgressionError
+  @furdust02 for KcRadicalChowlaMoebius
+  @saundersashley201 for KcTargetThm15TwoMoebius
+  @NanachiKyubey for the GRH migration
+  Levent Alpöge and Claude for GRH.
+
+See GRH-NOTICE and GRH-ATTRIBUTION.md for the original attribution to the
+GRH project including the full list of third-party notices. Only the import
+closure of the all-integer two-Möbius theorem is required for this build.

@@ -2,7 +2,15 @@
 
 Source [10.5281/zenodo.22959603](https://doi.org/10.5281/zenodo.22959603). The [concordance](concordance.md) fixes the precise version, statements, page numbers and TeX ranges. The following are alternative arguments and proposed extensions, with no priority claim. The original article has not been changed.
 
-## Main results
+## Combined proof of the main conclusions
+
+The additional [v1.0.2 build](../scripts/goldbach/README.md) supplies the single input from the [pinned proof by goldbach-proofs](https://github.com/Goldbach-Proofs/binary-goldbach-chowla/tree/ed8973cdab5372e520a9be0f301d96791eddc615). See the [attribution](../scripts/goldbach/NOTICE). The imported argument, including its use of the GRH proof, is credited to its authors. The new work here consists of the migration, the application and the transfer to reflected signs.
+
+[Conclusion](../scripts/goldbach/Conclusion.lean.in) first identifies the two unweighted real Möbius sums over the same range. The term at zero vanishes and all ordered pairs are retained. The fixed residue estimate follows from the local Tauberian argument. This gives `all_tight`, `all_budgets`, `all_liouville` and `all_counts`. In particular, `main_11`, `main_12`, `main_13` and `main_14` have no outstanding analytic premise. The last theorem gives the stated logarithmic bounds for every sufficiently large integer. The set of exceptional primes above an existential threshold is empty by `no_exceptional_primes`. These results provide no explicit numerical threshold.
+
+The [additional report](goldbach.json) binds the local proof manifest to the exact source and transformation hashes for 810 upstream files compiled as 815 modules. The external result and all eleven applications use only `propext`, `Classical.choice` and `Quot.sound`. The combined module passed `leanchecker --fresh --verbose Conclusion`. This is a separate verification from the six kernels in the comparison. The independent Liouville route still has the two premises below. The original auxiliary statements and the review work listed at the end remain open.
+
+## Statements in the standalone comparison
 
 | Original | Lean entry points | Scope |
 |---|---|---|

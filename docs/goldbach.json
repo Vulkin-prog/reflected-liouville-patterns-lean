@@ -1,0 +1,77 @@
+{
+  "lean": "v4.37.0-rc2",
+  "mathlib": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
+  "source": "https://github.com/Goldbach-Proofs/binary-goldbach-chowla/tree/ed8973cdab5372e520a9be0f301d96791eddc615",
+  "upstream_version": "v1.0.2",
+  "modules": 815,
+  "upstream_files": 810,
+  "modules_with_line_edits": 141,
+  "manifest_sha256": "4f2fb76128ab39951968cc40f2cb28275990f477ba0888964d2ec5dd970922f0",
+  "local_proofs_sha256": "c8e30fef1961a4490a588df7b085c70a5400f80442fdaa9aeeb01ee6cf03bb41",
+  "conclusion_sha256": "2a078587dfa4c604e20821eeb2a2397cc0789347d190fe4f2d624da012dcc915",
+  "axiom_inventory": {
+    "Conjectures.Goldbach.KcTargetThm15TwoMoebiusAllN": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReflectedPatterns.reflected_moebius": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReflectedPatterns.fixed_progressions": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReflectedPatterns.all_tight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReflectedPatterns.all_budgets": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReflectedPatterns.all_liouville": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReflectedPatterns.all_counts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReflectedPatterns.main_11": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReflectedPatterns.main_12": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReflectedPatterns.main_13": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReflectedPatterns.main_14": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReflectedPatterns.no_exceptional_primes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "fresh_kernel_replay": "leanchecker --fresh --verbose Conclusion",
+  "status": "accepted",
+  "scope": "Separate local build of the combined theorem. No Palomar submission."
+}
