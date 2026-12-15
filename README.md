@@ -2,6 +2,8 @@
 
 Lean 4 project for Brice Pouly's [Zenodo article](https://doi.org/10.5281/zenodo.22959603). One Palomar record is intended. The verified comparison is **partial**. It proves two new reductions of the density problem, a stronger dilation descent and the endpoint implication. No submission has been made.
 
+The [eight-page research note](docs/mobius-transfer.pdf) ([TeX](docs/mobius-transfer.tex)) describes both arguments and links to the [proof commit](https://github.com/Vulkin-prog/reflected-liouville-patterns-lean/tree/2b40bac4bc12717b7237ff61ae0e5ed5741ab47d).
+
 ## New results
 
 For completely multiplicative signs let the exceptional primes be those with value +1. Allow the two functions to vary independently with the total. Assume their exceptional primes have uniformly vanishing reciprocal tails. [The main reduction](ReflectedPatterns/Reduction.lean) needs just one estimate

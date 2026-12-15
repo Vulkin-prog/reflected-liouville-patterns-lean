@@ -1,0 +1,290 @@
+\documentclass[11pt,a4paper]{article}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\setlength{\emergencystretch}{2em}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,microtype}
+\usepackage[margin=26mm,headheight=14pt]{geometry}
+\usepackage{xcolor}
+\definecolor{sea}{HTML}{006D70}
+\definecolor{ink}{HTML}{193455}
+\usepackage[colorlinks=true,urlcolor=sea,citecolor=sea,linkcolor=ink,pdfauthor={Research note for Brice Pouly, drafted by OpenAI Codex},pdftitle={Four reflected signs from a single convolution}]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Reflected signs}\fancyhead[R]{\small\color{sea}One analytic input}
+\fancyfoot[C]{\small\thepage}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Pp}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\setP}{\mathcal P}
+\newcommand{\lam}{\lambda}
+\newcommand{\norm}[1]{\left\|#1\right\|}
+\newcommand{\ab}[1]{\left|#1\right|}
+\newcommand{\repo}{https://github.com/Vulkin-prog/reflected-liouville-patterns-lean}
+\newcommand{\file}[1]{\href{\repo/blob/2b40bac4bc12717b7237ff61ae0e5ed5741ab47d/ReflectedPatterns/#1.lean}{\texttt{#1}}}
+\newcommand{\lean}[1]{{\color{sea}\small\textsf{Lean.}}\enspace #1}
+\setlength{\parskip}{.26em}
+\setlength{\parindent}{1.2em}
+\allowdisplaybreaks
+\begin{document}
+\thispagestyle{plain}
+\noindent{\color{sea}\small\sffamily RESEARCH NOTE \hfill FOR CRITICAL REVIEW}
+\vspace{1.6em}
+
+\noindent{\LARGE\bfseries\color{ink} Four reflected signs from a single convolution\par}
+\smallskip
+\noindent{\large Independent prime perturbations and a uniform linear bound\par}
+\medskip
+\noindent{\small Prepared for Brice Pouly by OpenAI Codex. This is a proposed extension of \cite{P}. The links refer to Lean proofs. The external estimate is an explicit hypothesis in the comparison.}
+\newcommand{\F}{\mathcal F}
+\newcommand{\A}{\mathcal A}
+\newcommand{\cN}{\mathcal N}
+\newcommand{\den}{\rho}
+\newcommand{\mo}{\mu}
+\newcommand{\weight}{w}
+
+\section{What the input buys}
+Let $\F$ be a family of completely multiplicative functions on the positive integers with values in $\{1,-1\}$. Set $E_f=\{p\text{ prime}:f(p)=1\}$. Suppose
+\begin{equation}\label{tight}
+ \sup_{f\in\F}\sum_{\substack{p>Y\\p\in E_f}}\frac1p\longrightarrow0
+ \qquad (Y\longrightarrow\infty).
+\end{equation}
+All sums of nonnegative terms may be read as suprema over finite sets. Splitting at one fixed cutoff gives a finite common upper bound $M$ for the full sums. Define
+\[
+ P_2=\sum_{p\ \mathrm{prime}}p^{-2},\quad \den=e^{-42P_2-4M},\quad
+ \cN_{s,t}(N;f,g)=\#\{0<n<N:f(n)=s,\ g(N-n)=t\}.
+\]
+
+\begin{theorem}\label{th}
+Assume the all-integer estimate
+\begin{equation}\label{m}
+ \sum_{0<n<N}\mo(n)\mo(N-n)=o(N).
+ \tag{M}
+\end{equation}
+Then for every sufficiently large integer $N$,
+\[
+ \cN_{s,t}(N;f,g)\ \ge\ \frac{\den}{8}N
+ \qquad(f,g\in\F,\ s,t\in\{1,-1\}).
+\]
+\end{theorem}
+
+Only the coefficient is uniform in $M$ alone. The threshold can depend on how quickly \eqref{tight} tends to zero. In particular, a bound on the full reciprocal sum without a uniform tail estimate does not justify the argument. Both functions may be chosen after seeing $N$.
+
+The formal statement in \cite{B} is exactly the input \eqref{m}, including odd totals. Its proof uses a separate development on Dirichlet $L$-functions. The argument below needs no named estimate in progressions, no quantitative saving and no reflected estimate with a weight.
+
+\lean{\file{Patterns}, \file{Moebius}, \file{Density}, \file{Reduction}. The single-input path composes \texttt{mob\_AP\_of\_pairs} with \texttt{explicit\_transfer}.}
+
+\newpage
+\section{Recovering all fixed progression means}
+\begin{lemma}\label{taub}
+Suppose $|a_n|\le1$ for $n\ge0$ and $\sum_{j=0}^n a_ja_{n-j}=o(n)$ in $\mathbb C$. Then for each fixed $d\ge1$ and $0\le r<d$,
+\[
+ \sum_{\substack{0\le n<N\\ n\equiv r\bmod d}}a_n=o(N).
+\]
+\end{lemma}
+
+\begin{proof}
+Write $b_n$ for the convolution and $F(q)=\sum_{n\ge0}a_nq^n$. For any $\eta>0$ choose $C$ with $|b_n|\le C+\eta n$ for every $n$. For $0\le q<1$, absolute convergence gives
+\[
+ |F(q)|^2=|F(q)^2|=\ab{\sum_{n\ge0}b_nq^n}
+ \le \frac C{1-q}+\frac{\eta q}{(1-q)^2}.
+\]
+Put $u=e^{-1/N}$. Since $(1-u)^{-1}\le N+1$, the supremum of $|F(q)|$ for $0\le q\le u$ is $o(N)$. Hence for any fixed polynomial $P$ the sum $\sum a_n u^n P(u^n)$ is $o(N)$ by expansion into finitely many powers.
+
+For $\delta>0$, let
+\[
+ R(y)=\min\left(1,\max\left(0,\frac{ey-1}{\delta}\right)\right).
+\]
+Approximate $R(y)/\max(e^{-1},y)$ uniformly on $[0,1]$ by a real polynomial $P$ within $\delta$, using Weierstrass approximation. As $R$ vanishes on $[0,e^{-1}]$, this yields
+\[
+ |yP(y)-R(y)|\le \delta y.
+\]
+The factor $y$ makes the infinite error summable, with total at most $2\delta N$ on the grid $y=u^n$. For $n\ge N$ the ramp vanishes. For $n<N$ it equals one unless $0<N-n<\delta N$, since $e^v\ge1+v$. The sharp cutoff thus costs at most another $\delta N$. Taking $N$ to infinity and then $\delta$ to zero proves the ordinary prefix bound.
+
+Replacing $a_n$ by $a_n z^n$ for $|z|=1$ replaces $b_n$ by $b_n z^n$. Apply the prefix bound at each $d$th root of unity and use finite Fourier inversion.
+\end{proof}
+
+Take $a_0=0$, $a_n=\mo(n)$ for $n>0$. All fixed progression sums of $\mo$ are now available under \eqref{m}. There is no restriction on the gcd of $r$ and $d$.
+
+\lean{\file{Abel}, \file{Radius}, \file{Poly}, \file{Ramp}, \file{Cutoff}, \file{Fourier}. The proof uses the square of an ordinary generating function, without conjugating its coefficients.}
+
+\newpage
+\section{A detector with signed weights}
+
+Extend signs and $\mo$ by zero at zero. Put $\weight_f(n)=\mo(n)f(n)$ and
+\[
+ K_N(n)=\begin{cases}
+ 0&N\ \text{odd and }n\ \text{odd},\\
+ 1&\text{otherwise},
+ \end{cases}
+ \qquad [u,v]_N=\sum_{0\le n<N} K_N(n)u(n)v(N-n).
+\]
+The detector $\weight_f+s\mo=\mo(f+s)$ is supported on the desired sign and has absolute value at most two. It can take negative values. Expansion and the triangle inequality give
+\begin{align}
+ |[\weight_f,\weight_g]_N|&\le 4\cN_{s,t}(N;f,g)+|[\mo,\mo]_N|\label{det}\\
+ &\hspace{9mm}+|[\mo,\weight_g]_N|+|[\weight_f,\mo]_N|.\notag
+\end{align}
+At an odd total the involution $n\mapsto N-n$ interchanges the two parities of the open interval and preserves the product $\mo(n)\mo(N-n)$. Consequently the second term on the right is the modulus of half the sum in \eqref{m}. At even totals the multiplier is one. The parity rule is essential for the main term below.
+
+\subsection*{A finite approximation}
+Choose $Y\ge2$. For $s=\pm1$ and integer $u$ put
+\[
+ A_{p,s}(u)=
+ \begin{cases}
+  0 & p^2\mid u,\\
+  -s & p\mid u,\ p^2\nmid u,\\
+  1 & p\nmid u.
+ \end{cases}
+ \qquad W_f(n)=\prod_{p\le Y}A_{p,f(p)}(n).
+\]
+Here and below the product index $p$ is prime. On $1\le n\le N$, equality $W_f(n)=\weight_f(n)$ holds unless $n$ is divisible by some $p^2$ for $p>Y$ or by some $p\in E_f$ for $p>Y$. Indeed, a visible square kills both sides, and all unobserved squarefree factors otherwise contribute one.
+
+Let $D_f$ count the union of these exceptions. Then
+\[
+ D_f\le N\left(\sum_{p>Y}p^{-2}+\sum_{p>Y,\ p\in E_f}p^{-1}\right).
+\]
+Each replacement in a bracket against a bounded factor of modulus at most one costs at most $2D_f$, also in the reflected position. At zero both the original weight and $W_f$ vanish.
+
+\lean{\file{Witness}, \file{Parity}, \file{Factor}, \file{Omissions}, \file{Replacement}.}
+
+\newpage
+\section{The prime-square computation}
+Let $Q=\prod_{p\le Y}p^2$. For a prime $p$ and signs $a,b$ define
+\[
+ B_p=\frac1{p^2}\sum_{n\bmod p^2}K_{N,p}(n)A_{p,a}(n)A_{p,b}(N-n),
+ \qquad
+ K_{N,p}=\begin{cases}K_N&p=2,\\1&p>2.\end{cases}
+\]
+When taking products set $a=f(p)$ and $b=g(p)$. By the Chinese remainder theorem and comparison of an incomplete final period with its mean,
+\begin{equation}\label{period}
+ \ab{[W_f,W_g]_N-N\prod_{p\le Y}B_p}\le 2Q .
+\end{equation}
+The mean can have either sign. The object to bound from below is its modulus.
+
+\subsection*{An independent count}
+For odd $p$ the two exceptional progressions are disjoint if $p\nmid N$. They each contain one square multiple and $p-1$ other sites. When $p\mid N$ these progressions coincide, with one or two square multiples removed. The same analysis works at $2$ for even $N$. Thus
+\[
+ p^2 B_p =
+ \begin{cases}
+ p^2-2p-(a+b)(p-1)&p\nmid N,\ p>2,\\
+ p^2-p+ab(p-1)&p^2\mid N,\\
+ p^2-p+ab(p-2)&p\mid N,\ p^2\nmid N,\\
+ -a&p=2,\ N\text{ odd}.
+ \end{cases}
+\]
+For the last line the sole surviving input is $n=2\bmod 4$. Removing the selector would give $-a-b$, which vanishes for opposite signs. At $p=3$, the first line can be $-1$, explaining the need for an absolute value.
+
+\subsection*{The bound used in Lean}
+For $p=2,3$ the integer numerator has modulus at least one. For $p\ge5$ let
+\[
+ x=\frac{2}{p^2}+\frac{2}{p}\big(\ind_{a=1}+\ind_{b=1}\big).
+\]
+Each square multiple costs one and each exceptional prime multiple costs at most two per endpoint. Since $|A_{p,a}|\le1$, the loss of a product is at most the sum of the individual losses. It follows that $B_p\ge1-x$, where $0\le x\le22/25$ and $px\le22/5$.
+
+\lean{\file{Cycles}, \file{Tensor}, \file{Small}, \file{Majorant}. The closed forms give a separate check. Lean enumerates the small periods and bounds the rest directly.}
+
+\newpage
+\section{Preserving the first-order cost}
+Use the same expression for $x$ at every prime. We claim
+\begin{equation}\label{cost}
+ |B_p|\ge\exp(-x-40/p^2).
+\end{equation}
+At $2,3$ this follows from $e^{40/p^2}\ge e^4>9$. For $p\ge5$, the inequality $1+x\le e^x$ gives $1-x\ge e^{-x}(1-x^2)$. For $p\ge7$ we have $2x^2\le40/p^2\le1$, so
+\[
+ (1-x^2)e^{40/p^2}\ge(1-x^2)(1+2x^2)\ge1.
+\]
+At $p=5$ the required inequality follows from
+\[
+ \big(1-(22/25)^2\big)e^{8/5}
+ \ \ge\ \big(1-(22/25)^2\big)(11/10)^{16}>1 .
+\]
+This proves \eqref{cost}. Summing the exponent costs at most $42P_2+4M$. In particular $\left|\prod_{p\le Y}B_p\right|\ge\den$ for every cutoff.
+
+\subsection*{Order of quantifiers}
+Set $\delta=\den/24$. By \eqref{tight} fix one $Y$ with $D_f\le\delta N$ for every $f$ and $N$. For this $Y$ the two mixed brackets with finite products are bounded by $\delta N$ in modulus for all sufficiently large $N$. Indeed, the product and parity weights are periodic with period $Q$. Even the reflected weights, which depend on $N$, have only finitely many residue patterns. Sum Lemma~\ref{taub} over that fixed collection of classes. In the reflected direction interchange the summands, using $\mo(0)=W_f(0)=0$.
+
+Increase the threshold until $|[\mo,\mo]_N|\le\delta N$ and $2Q\le\delta N$. By \eqref{det}, \eqref{period} and the replacement costs,
+\[
+ \den N\le 4\cN_{s,t}(N;f,g)+4D_f+4D_g+2Q+3\delta N
+ \le4\cN_{s,t}(N;f,g)+12\delta N.
+\]
+This proves Theorem~\ref{th}. Choosing smaller errors yields a uniform lower limit of $\den/4$ for the normalized counts. The Lean result records the eventual bound $\den/8$.
+
+\lean{\file{Cost}, \file{Product}, \file{Cross}, \file{Density}. The finite inequality is \texttt{density\_step}.}
+
+\newpage
+\section{Budgets and a second route}
+For $\theta<1$, a bound $\sum_{p\in E_f}p^{-\theta}\le M$ implies \eqref{tight} by comparison with $M Y^{\theta-1}$ and gives the same upper bound $M$ for the full reciprocal mass. The case $M=0$ includes Liouville. If instead $\#(E_f\cap[1,X])\le CX^\beta$ for $0\le\beta<1$ and $X\ge2$, select $\beta<\theta<1$. The intervals $(2^j,2^{j+1}]$ give the uniform power budget
+\[
+ C\,2^\beta\sum_{j\ge0}2^{j(\beta-\theta)}
+ =\frac{C\,2^\beta}{1-2^{\beta-\theta}}.
+\]
+A linear lower bound implies the powers in \cite[Theorems 1.1 and 1.2]{P}. For Liouville, summing by the product of the two signs bounds the two product classes below. The exceptional set defined in \cite[Theorem 1.4]{P} is empty after a sufficiently large threshold under \eqref{m}. No effective threshold is calculated here.
+
+\subsection*{Independent proof from fixed masks}
+Assume instead the Liouville means on every fixed progression are $o(X)$ and, for each fixed $d\ge1$,
+\[
+ \sum_{\substack{1\le n\le X\\d\mid n}}\lambda(n)\lambda(X+1-n)=o(X).
+\]
+The latter is the affine estimate of \cite[Theorem 1]{L} after $n=dm$. This yields a short alternative proof of positive density.
+
+Write $X=N-1$ and $S=(E_f\cup E_g)\cap[1,Y]$. Put $d=\prod_{p\in S,\ p\nmid N}p$. Restrict to $n=dm$ with $m$ avoiding $S$. Every $p\in S$ then avoids $N-n$. In the absence of larger exceptional prime divisors the target for $\lambda(n)$ is $\lambda(d)f(d)s$, and that for $\lambda(N-n)$ is $t$. Expand both indicators and apply inclusion--exclusion to $m$. The count before removing larger primes is
+\[
+ \frac{X}{4d}\prod_{p\in S}(1-1/p)+o_Y(X).
+\]
+There are finitely many $d,S$ and signs. The product is at least $e^{-4M}$. For each endpoint a larger exceptional prime $p$ costs at most $X/(dp)+1$. The extra ones sum to $o(X)$ uniformly by splitting at a second fixed cutoff and using \eqref{tight}. Choose the reciprocal tails small compared with $e^{-4M}$, then increase $X$. The same $1/d$ occurs in the cost and the supply, and $d$ is bounded in terms of the chosen $Y$.
+
+\lean{\file{Budget}, \file{Counting}, \file{Paper}, \file{Sift}, \file{Selector}, \file{Collisions}, \file{Linear}.}
+
+\newpage
+\section{Two results independent of the convolution}
+\subsection*{Short descent including singular points}
+For $N\ge2$ write $r_a(x)=ax\bmod N$ with least nonnegative residues. Let $D_a$ count $0\le x<N$ such that $f(r_a(x))\ne f(a)f(x)$, including singular errors. Fix $\kappa=\pm1$ and let $E$ count the failures of $f(N-x)=\kappa f(x)$ on $0<x<N$. Then for every $b\ge1$,
+\[
+ D_b\le b^2\left(\prod_{p\le b}p\right)^2(E+1)\le64^b(E+1).
+\]
+
+To see this, assume $b\ge2$. Each nonzero $x$ has some $1\le a<b$ with $r_a(x)$ within $N/b$ of an endpoint. Indeed, if all $b-1$ residues avoid both strips, two occupy the same one of $b-2$ interior bins of width $N/b$. Subtract their indices. The singular inputs $r_b(x)=0$ cost at most $b-1$, by indexing them by $bx/N$.
+
+Discard errors of $a$ at $x$ or $r_b(x)$. Commuting the two multiplications now transports a $b$-error at $x$ to one at $y=r_a(x)$ with $r_b(y)\ne0$. The lower strip has no such error since $by<N$. On the upper strip, $r_b(y)=N-b(N-y)$, so the two reflection identities at $y$ and $b(N-y)$ rule out an error. The second point runs injectively with $y$. Each multiplier $a$ has fibres of size at most $a$. Consequently
+\[
+ D_b\le (b-1)+(b+1)\sum_{1\le a<b}D_a+b(b-1)E .
+\]
+
+For composite $b=uv$ with $u,v\ge2$, use $D_{uv}\le D_u+uD_v$ and $u^2+uv^2\le(uv)^2$. For prime $b$, substitute the inductive estimate with the common primorial up to $b-1$ into the displayed recurrence. The extra factor $b^2$ in the square of the primorial absorbs the resulting cost. The base is $D_1=0$. The last inequality uses the elementary primorial bound $4^b$ and $b\le2^b$.
+
+\subsection*{Endpoint obstruction}
+At an odd prime total $p$ prescribe $f(q)=(q/p)$ at primes below $p$ and $-1$ elsewhere. Multiplicativity gives $f(n)=(n/p)$ throughout $0<n<p$. Reflection then fixes the second sign given the first. Uniform existence under every fixed reciprocal budget would therefore force $\sum_{q<p,\ (q/p)=1}1/q\to\infty$ along primes $p$, as in \cite[Proposition 11.1]{P}.
+
+\lean{\file{Cocycle}, \file{Dirichlet}, \file{Strip}, \file{Descent}, \file{Growth}, \file{Endpoint}.}
+
+\newpage
+\section{What has been checked}
+The \href{\repo/tree/2b40bac4bc12717b7237ff61ae0e5ed5741ab47d}{proof commit} separates the \href{\repo/blob/2b40bac4bc12717b7237ff61ae0e5ed5741ab47d/Challenge.lean}{independent statements} from their \href{\repo/blob/2b40bac4bc12717b7237ff61ae0e5ed5741ab47d/Solution.lean}{solutions}. The comparison uses Lean 4.37.0-rc2 and a fixed Mathlib revision. Its 70 statements include the two different analytic reductions, the finite transfer inequality, the descent and the endpoint implication. The original inverse and zero-detection arguments in \cite{P} are outside that comparison.
+
+\paragraph{Three checks against false strengthening.}
+First, tightness is uniform over the family. Separate convergence of the prime sums for every function does not permit choosing one cutoff for all of them. Second, the fixed-period argument allows $N$ to vary because there are finitely many residue tables at each fixed cutoff. It would give no quantitative rate if the cutoff grew with $N$. Third, equation \eqref{det} uses a signed sum. Positivity at every prime is false, and one cannot infer equidistribution of the perturbed signs from the inequality.
+
+\paragraph{Independent finite checks.}
+The \href{\repo/blob/2b40bac4bc12717b7237ff61ae0e5ed5741ab47d/scripts/diagnostics.py}{diagnostic script} reproduces the original archived output byte for byte. It also tests the prime-square formulas by enumerating every total modulo $p^2$ and all four prime orientations for every prime $p\le101$. Of the 303,988 numerators, ten are negative and none is zero. Without the parity restriction four zeros occur at $2$. These checks are independent of the asymptotic argument.
+
+\begin{thebibliography}{9}
+\bibitem{P} B.~Pouly,
+\href{https://doi.org/10.5281/zenodo.22959603}{\emph{Reflected sign patterns of the Liouville function at every large total}},
+Zenodo, Theorems 1.1, 1.2 and 1.4, Corollary 1.3, Lemma 4.1 and Proposition 11.1.
+\bibitem{B} goldbach-proofs,
+\href{https://doi.org/10.5281/zenodo.24971842}{\emph{A Lean Formalization of the Binary Corr\'adi--K\'atai Conjecture}}, software archive v1.0.0.
+For the exact statement used here see the
+\href{https://github.com/Goldbach-Proofs/binary-goldbach-chowla/blob/ed8973cdab5372e520a9be0f301d96791eddc615/Conjectures/Goldbach/KcTargetThm15TwoMoebiusAllN.lean}{all-integer M\"obius theorem} in the repository at revision \texttt{ed8973cdab53}. This pin is distinct from the archive citation.
+\bibitem{L} K.~Lin,
+\href{https://doi.org/10.5281/zenodo.24868587}{\emph{Quantitative Reflected Chowla}}, preprint, Theorem 1 and Section 7. The alternative mask argument uses the stated affine result as a hypothesis.
+\end{thebibliography}
+
+\medskip
+\noindent{\small\color{ink}This note is a proposal for critical review, separate from the archived article. No claim of author approval or independent human review is made.}
+\end{document}
