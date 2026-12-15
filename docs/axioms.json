@@ -1,0 +1,2928 @@
+{
+  "ReflectedPatterns.Cyclic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Moebius.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.Endpoint": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Endpoint.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.L": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Patterns.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.L_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Patterns.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.L_signs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Patterns.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Marginals": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Patterns.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.MobAP": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Moebius.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.MobPairs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Moebius.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.Reflections": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Patterns.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.Results.abel_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.absolute_local": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.blocks_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.blocks_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.budget_density": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.budget_density_masks": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.budget_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.budget_tight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.clean_value": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.counting_budget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.counting_density": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.cycles_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.density_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.edge_estimate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.explicit_transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.exponential_descent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.generating_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.landmark": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.large_coprime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.liouville_density": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.lost_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.main_component": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.mask_transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.missing": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.mixed_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.mob_AP_of_pairs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.mob_half": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.mob_kept": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.moebius_transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.necessary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.negligible_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.no_exceptions": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.omitted_small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.ordinary_from_pairs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.panel_agrees": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.periodic_mob": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.polynomial_saving": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.primorial_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.product_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.product_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.pull_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.radial_saving": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.ramp_width": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.refined_local": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.reflected_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.residue_from_pairs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.robust": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.separated": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.short_descent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.sift_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.signed_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.single_budget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.single_counting": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.single_input": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.single_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.singular_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.small_exact": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.small_factor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.surgery_cover": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.survival_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.switch_lt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.switch_misses": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.switch_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.switch_signs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.transport": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.twist_ordinary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.unchanged_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.unit_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.unit_pull": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Results.witness_inequality": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.Signs": {
+    "axioms": [],
+    "file": "ReflectedPatterns/Model.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.SmallPairs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Abel.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.Tight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Patterns.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.UniformDensity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Patterns.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.abel_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Abel.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.absolute_local": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Lower.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.adjusted": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Transport.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.adjusted_sign": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Transport.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.atom": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Moebius.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.atom_abs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Moebius.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.atom_loss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Majorant.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.atom_mirror": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Factor.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.atom_period": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Moebius.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.atom_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Factor.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.blocks_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Tensor.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.blocks_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Tensor.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.blocks_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Tensor.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.blocks_period": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Tensor.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.both": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Moebius.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.both_period": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Tensor.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.budget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Budget.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.budget_density": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Budget.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.budget_density_masks": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Budget.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.budget_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Budget.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.budget_subset": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Budget.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.budget_tight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Budget.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.ceilingD": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Selector.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.ceilingD_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Selector.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.charge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Majorant.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.charge_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Lower.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.charge_nn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Lower.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.charge_times": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Cost.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.clean_value": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Patterns.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.combined_loss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Majorant.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.composite_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Growth.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.counting": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Budget.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.counting_budget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Counting.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.counting_density": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Counting.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.coupled": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Witness.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.coupled_straight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Cross.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.coupled_swap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Cross.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.cycles_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Cycles.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.cycles_repeat": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Cycles.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.cyclicMean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Moebius.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.damped_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Abel.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.density_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Density.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.detector": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Witness.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.detector_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Witness.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.detector_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Witness.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.detector_support": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Witness.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.detector_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Witness.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.dist_same_bin": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Dirichlet.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.dyadic_charge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Counting.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.edge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Strip.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.edge_estimate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Strip.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.err_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Model.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.err_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Cocycle.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.errors": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Model.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.exact_outside": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Omissions.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.exp_minorant": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Lower.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.explicit_transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Density.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.exponential_descent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Growth.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.failures": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Model.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.fibre_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Majorant.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.finite_cross": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Cross.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.finite_surgery": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Transport.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.first_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Prefixes.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.flip_range": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Parity.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.floor_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Prefixes.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.gap_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Dirichlet.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.generating": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Abel.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.generating_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Abel.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.hit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Collisions.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.hit_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Collisions.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.hit_mod": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Collisions.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.ind_sign": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Expansion.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.initial_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Abel.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.jointMarks": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Selector.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.joint_bounded": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Selector.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.joint_mass_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Tightness.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.joint_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Selector.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.keep": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Moebius.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.keep_abs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Moebius.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.keep_flip": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Parity.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.keep_period": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Tensor.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.landmark": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Dirichlet.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.large_coprime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Selector.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.left_clean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Transport.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.liouville_density": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Paper.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.localZ": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Small.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.local_cast": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Small.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.losses_small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Linear.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.lost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Collisions.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.lost_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Collisions.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.main_component": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Replacement.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.margin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Product.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.mark_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Selector.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.marks": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Selector.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.marks_small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Tightness.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.marks_split": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Tightness.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.mask_supply": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Survival.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.mask_transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Linear.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.matchAt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Patterns.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.match_split": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Sift.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.mean_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Cycles.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.mem_errors": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Model.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.mem_patterns": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Patterns.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.mem_sites": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Patterns.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.minority": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Paper.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.minority_transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Paper.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.mirrorKeep": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Parity.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.mirror_abs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Parity.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.mirror_period": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Cross.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.missing": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Model.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.mixed_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Cross.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.mob": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Moebius.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.mob_AP_of_pairs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Reduction.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.mob_abs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Moebius.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.mob_half": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Parity.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.mob_kept": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Parity.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.mob_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Moebius.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.moebius_transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Density.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.mul_abs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Moebius.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.multiples": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Omissions.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.necessary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Endpoint.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.negligible_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Tightness.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.no_exceptions": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Paper.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.no_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Model.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.omitted": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Omissions.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.omitted_small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Omissions.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.ordinary_from_pairs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Cutoff.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.panel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Moebius.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.panel_abs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Moebius.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.panel_agrees": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Factor.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.panel_mirror": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Factor.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.panel_period": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Moebius.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.patterns": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Patterns.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.periodic_mob": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Parity.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.polyTerm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Poly.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.polynomial_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Cutoff.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.polynomial_cutoff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Ramp.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.polynomial_saving": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Poly.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.prime_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Product.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.prime_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Growth.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.primorial_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Growth.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.primorial_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Growth.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.product_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Cocycle.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.product_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Product.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.profile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Ramp.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.profile_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Ramp.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.pull": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Model.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.pull_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Model.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.pure_budget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Paper.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.radial_saving": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Radius.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.radius": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Radius.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.radius_lt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Radius.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.radius_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Radius.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.radius_pow": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Radius.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.radius_size": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Radius.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.ramp": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Ramp.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.rampTerm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Cutoff.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.ramp_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Cutoff.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.ramp_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Ramp.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.ramp_support": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Cutoff.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.ramp_width": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Ramp.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.ramp_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Ramp.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.reduced_loss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Cost.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.refined_local": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Cost.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.reflect_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Prefixes.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.reflected_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Prefixes.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.reflected_res": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Strip.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.regular": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Cocycle.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.replace_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Replacement.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.replace_left": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Replacement.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.replace_right": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Replacement.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.res": {
+    "axioms": [],
+    "file": "ReflectedPatterns/Model.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.res_comm": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Model.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.res_lt": {
+    "axioms": [],
+    "file": "ReflectedPatterns/Model.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.res_mul": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Model.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.residue_from_pairs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Fourier.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.residue_transform": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Fourier.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.residues": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Endpoint.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.right_clean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Transport.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.robust": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Paper.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.root_filter": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Fourier.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.selector": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Selector.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.selector_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Selector.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.selector_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Selector.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.selfSum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Abel.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.separated": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Selector.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.short_descent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Descent.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.sift_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Sift.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.sign_abs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Moebius.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.sign_ne": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Model.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.sign_one": {
+    "axioms": [],
+    "file": "ReflectedPatterns/Model.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.sign_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Factor.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.signed_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Expansion.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.single_budget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Reduction.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.single_counting": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Reduction.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.single_input": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Reduction.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.single_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Reduction.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.singular_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Strip.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.sites": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Patterns.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.sites_sieve": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Sift.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.small_exact": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Small.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.small_factor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Small.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.spanP": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Moebius.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.span_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Moebius.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.squareMass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Product.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.square_summable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Product.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.square_tail": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Product.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.sum_unit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Cycles.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.surgery_cover": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Transport.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.survival": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Sift.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.survival_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Survival.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.switch": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Endpoint.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.switch_lt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Endpoint.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.switch_misses": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Endpoint.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.switch_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Endpoint.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.switch_signs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Endpoint.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.tail": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Collisions.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.tail_card": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Tightness.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.tail_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Tightness.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.tiny_exp": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Lower.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.toll": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Descent.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.toll_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Descent.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.totalZ": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Small.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.total_cast": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Small.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.total_charge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Product.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.total_reduce": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Small.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.transport": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Cocycle.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.twice_progression": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Descent.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.twist_ordinary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Fourier.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.twist_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Fourier.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.unchanged_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Cocycle.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.uniform_masks": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Survival.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.uniform_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Product.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.union_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Tightness.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.union_price": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Omissions.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.unit_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Cocycle.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.unit_pull": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Model.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.unsifted_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Expansion.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.weight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Moebius.lean",
+    "kind": "def"
+  },
+  "ReflectedPatterns.weight_abs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Moebius.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.weight_squarefree": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Factor.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.witness_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Witness.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.witness_cover": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Descent.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.witness_expand": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Witness.lean",
+    "kind": "theorem"
+  },
+  "ReflectedPatterns.witness_inequality": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ReflectedPatterns/Witness.lean",
+    "kind": "theorem"
+  }
+}

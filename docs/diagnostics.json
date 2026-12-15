@@ -1,0 +1,48 @@
+{
+  "deposit": {
+    "matches_bytes": true,
+    "output_sha256": "5f8290f70bc5adccf73aa8e9bdc72bde83a0121908e1be7ac179f7c5bb5b2e64",
+    "code_sha256": "35f6321ce2e2ab3a9bde67c95a193e00053148f720cf7acf03e4034e223b15c8",
+    "checks": {
+      "cocycle_pairs": 6860,
+      "common_deletion_arithmetic_witnesses": 1,
+      "divisor_minimum_inequalities": 1835,
+      "nonsingular_descent_sign_identities": 59810,
+      "rectangular_energy_contexts": 625,
+      "sign_indicator_identities": 1580
+    }
+  },
+  "independent": {
+    "complete_periods": 303988,
+    "negative": 10,
+    "zeros_without_odd_total_rule": 4,
+    "min_abs_numerator": {
+      "2": 1,
+      "3": 1,
+      "5": 7,
+      "7": 23,
+      "11": 79,
+      "13": 119,
+      "17": 223,
+      "19": 287,
+      "23": 439,
+      "29": 727,
+      "31": 839,
+      "37": 1223,
+      "41": 1519,
+      "43": 1679,
+      "47": 2023,
+      "53": 2599,
+      "59": 3247,
+      "61": 3479,
+      "67": 4223,
+      "71": 4759,
+      "73": 5039,
+      "79": 5927,
+      "83": 6559,
+      "89": 7567,
+      "97": 9023,
+      "101": 9799
+    }
+  }
+}
